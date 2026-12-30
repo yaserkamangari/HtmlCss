@@ -5,66 +5,7 @@ body {
   margin-top: 80px;
   background: #f4f6f5;
 }
-
-.floating-menu {
-  /* قرار دادن منو در وسط بالای صفحه */
-  position: fixed;
-  top: 20px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 1000;
-
-  /* رنگ شفاف سبز کم‌رنگ + افکت شیشه‌ای */
-  background: rgba(167, 243, 208, 0.35);
-  /* سبز نعنایی کم‌رنگ با شفافیت 35% */
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  /* سازگاری با مرورگر سافاری */
-
-  /* حاشیه ظریف و سایه نرم */
-  border: 1px solid rgba(52, 211, 153, 0.3);
-  border-radius: 50px;
-  padding: 8px 16px;
-  box-shadow: 0 8px 32px rgba(6, 78, 59, 0.08);
-  direction: rtl;
-}
-
-.floating-menu ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.floating-menu a {
-  text-decoration: none;
-  color: #064e3b;
-  /* سبز تیره برای خوانایی بالا روی پس‌زمینه شفاف */
-  font-size: 14px;
-  font-weight: 500;
-  padding: 8px 18px;
-  border-radius: 30px;
-  transition: all 0.3s ease;
-  display: block;
-}
-
-/* افکت هاور (وقتی موس روی لینک می‌رود) */
-.floating-menu a:hover {
-  background: rgba(16, 185, 129, 0.18);
-  color: #022c22;
-}
-
-/* استایل آیتم فعال */
-.floating-menu a.active {
-  background: rgba(16, 185, 129, 0.85);
-  color: #ffffff;
-  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
-}
-
 main {
-  display: flex;
   width: 90%;
   max-width: 1100px;
   margin: 15px;
@@ -83,7 +24,6 @@ main {
 }
 
 .box {
-  width: 33%;
   background: #fff;
   padding: 14px;
   border-radius: 12px;
@@ -91,7 +31,8 @@ main {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  width: 280px;
+  width: 250px;
+  margin: 15px;
 }
 
 input,
@@ -113,8 +54,4 @@ button:hover {
   background: #059669;
 }
 
-#result {
-  font-weight: bold;
-  color: #064e3b;
-  min-height: 24px;
-}
+
