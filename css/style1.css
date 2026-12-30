@@ -1,19 +1,20 @@
-.p1{
+.p1 {
     color: #a00909;
     background-color: #3a26d0;
     border: 2px solid #000000;
 }
-.p2{
+
+.p2 {
     color: #2e2cb9;
     background-color: #d02525;
     border: 2px solid #0b0b0b;
 }
 
-.div1{
+.div1 {
     display: flex;
 }
 
-.div1 div{
+.div1 div {
     width: 33%;
     padding: 8px;
 }
