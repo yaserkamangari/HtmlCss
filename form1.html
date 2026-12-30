@@ -1,18 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html dir="rtl" lang="fa">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>جمع دو عدد</title>
-    <link rel="stylesheet" href="/css/form.css">
-    <script src="/js/script.js"></script>
+  <title>فرم</title>
+  <link rel="stylesheet" href="/css/form.css">
+  <script src="/js/script.js"></script>
 </head>
+
 <body>
-  <div class="box">
-    <input type="number" id="num1" placeholder="عدد اول را وارد کنید" step="any">
-    <input type="number" id="num2" placeholder="عدد دوم را وارد کنید" step="any">
-    <button onclick="addNumbers()">جمع کن</button>
-    <div id="result"></div>
-  </div>
+  <header>
+    <nav class="floating-menu">
+      <ul>
+        <li><a href="#">خانه</a></li>
+        <li><a href="#">دوره‌ها</a></li>
+        <li><a href="#">خدمات</a></li>
+        <li><a href="#">تماس</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="floating-footer">
+    <div class="box">
+      <input type="number" id="num1" placeholder="عدد اول را وارد کنید" step="any">
+      <input type="number" id="num2" placeholder="عدد دوم را وارد کنید" step="any">
+      <button onclick="addNumbers()">جمع کن</button>
+      <div id="result"></div>
+    </div>
+  </main>
 </body>
+
 </html>

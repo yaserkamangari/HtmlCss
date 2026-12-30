@@ -1,12 +1,9 @@
 body {
-      font-family: sans-serif;
-      display: flex;
-      justify-content: center;
-      margin-top: 80px;
-      background: #f4f6f5; 
-}
-main {
-  flex: 1;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  margin-top: 80px;
+  background: #f4f6f5;
 }
 
 .floating-menu {
@@ -18,9 +15,11 @@ main {
   z-index: 1000;
 
   /* رنگ شفاف سبز کم‌رنگ + افکت شیشه‌ای */
-  background: rgba(167, 243, 208, 0.35); /* سبز نعنایی کم‌رنگ با شفافیت 35% */
+  background: rgba(167, 243, 208, 0.35);
+  /* سبز نعنایی کم‌رنگ با شفافیت 35% */
   backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px); /* سازگاری با مرورگر سافاری */
+  -webkit-backdrop-filter: blur(12px);
+  /* سازگاری با مرورگر سافاری */
 
   /* حاشیه ظریف و سایه نرم */
   border: 1px solid rgba(52, 211, 153, 0.3);
@@ -41,7 +40,8 @@ main {
 
 .floating-menu a {
   text-decoration: none;
-  color: #064e3b; /* سبز تیره برای خوانایی بالا روی پس‌زمینه شفاف */
+  color: #064e3b;
+  /* سبز تیره برای خوانایی بالا روی پس‌زمینه شفاف */
   font-size: 14px;
   font-weight: 500;
   padding: 8px 18px;
@@ -84,33 +84,38 @@ main {
   color: #064e3b;
 }
 
-  .box {
-      background: #fff;
-      padding: 14px;
-      border-radius: 12px;
-      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      width: 280px;
-    }
-    input, button {
-      padding: 10px;
-      font-size: 15px;
-      border-radius: 8px;
-      border: 1px solid #ccc;
-    }
-    button {
-      background: #10b981;
-      color: #fff;
-      border: none;
-      cursor: pointer;
-    }
-    button:hover {
-      background: #059669;
-    }
-    #result {
-      font-weight: bold;
-      color: #064e3b;
-      min-height: 24px;
-    }
+.box {
+  background: #fff;
+  padding: 14px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 280px;
+}
+
+input,
+button {
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #10b981;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #059669;
+}
+
+#result {
+  font-weight: bold;
+  color: #064e3b;
+  min-height: 24px;
+}
