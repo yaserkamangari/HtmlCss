@@ -63,21 +63,19 @@ body {
   box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
 }
 
-.floating-footer {
-  /* ابعاد و وسط‌چین کردن با فاصله از پایین صفحه */
-  width: 92%;
+main {
+  display: flex;
+  width: 90%;
   max-width: 1100px;
-  margin: 40px auto 20px auto;
-  padding: 28px 32px 18px 32px;
+  margin: 15px;
+  padding: 15px;
   direction: rtl;
   box-sizing: border-box;
-
-  /* همان رنگ شفاف سبز کم‌رنگ + افکت شیشه‌ای منو */
+  gap: 10px;
   background: rgba(167, 243, 208, 0.35);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 
-  /* حاشیه ظریف، گوشه‌های گرد و سایه نرم */
   border: 1px solid rgba(52, 211, 153, 0.3);
   border-radius: 28px;
   box-shadow: 0 8px 32px rgba(6, 78, 59, 0.08);
@@ -85,6 +83,7 @@ body {
 }
 
 .box {
+  width: 33%;
   background: #fff;
   padding: 14px;
   border-radius: 12px;
